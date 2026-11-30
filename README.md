@@ -207,7 +207,7 @@ My mission is simple — bridge the gap between hardware and software through di
   </tr>
   <tr>
     <td><b><a href="https://github.com/yashwanthR1207/Inventory-QR">Inventory Qr</a></b></td>
-    <td><img src="https://skillicons.dev/icons?i=ts&theme=dark" height="25" align="center" /> <sub>58.2%</sub>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=css&theme=dark" height="25" align="center" /> <sub>35.1%</sub>&nbsp;&nbsp;<b>PLpgSQL:</b> <sub>5.7%</sub>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=html&theme=dark" height="25" align="center" /> <sub>1.0%</sub></td>
+    <td><img src="https://skillicons.dev/icons?i=ts&theme=dark" height="25" align="center" /> <sub>71.0%</sub>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=css&theme=dark" height="25" align="center" /> <sub>23.8%</sub>&nbsp;&nbsp;<b>PLpgSQL:</b> <sub>4.5%</sub></td>
   </tr>
   <tr>
     <td><b><a href="https://github.com/yashwanthR1207/yashwanthportfolio">Yashwanthportfolio</a></b></td>
