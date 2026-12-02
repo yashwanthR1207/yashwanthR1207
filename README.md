@@ -146,6 +146,10 @@ My mission is simple — bridge the gap between hardware and software through di
     <th>Tech Stack</th>
   </tr>
   <tr>
+    <td><b><a href="https://github.com/yashwanthR1207/Inventory-QR">Inventory Qr</a></b></td>
+    <td><img src="https://skillicons.dev/icons?i=js&theme=dark" height="25" align="center" /> <sub>78.5%</sub>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=css&theme=dark" height="25" align="center" /> <sub>14.5%</sub>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=python&theme=dark" height="25" align="center" /> <sub>3.4%</sub>&nbsp;&nbsp;<b>PLpgSQL:</b> <sub>3.2%</sub></td>
+  </tr>
+  <tr>
     <td><b><a href="https://github.com/yashwanthR1207/MRIT-backend">Mrit Backend</a></b></td>
     <td><img src="https://skillicons.dev/icons?i=js&theme=dark" height="25" align="center" /> <sub>76.6%</sub>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=cpp&theme=dark" height="25" align="center" /> <sub>23.4%</sub></td>
   </tr>
@@ -163,7 +167,7 @@ My mission is simple — bridge the gap between hardware and software through di
   </tr>
   <tr>
     <td><b><a href="https://github.com/yashwanthR1207/yashwanthR.info">Yashwanthr.Info</a></b></td>
-    <td><img src="https://skillicons.dev/icons?i=html&theme=dark" height="25" align="center" /> <sub>56.6%</sub>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=css&theme=dark" height="25" align="center" /> <sub>20.5%</sub>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=js&theme=dark" height="25" align="center" /> <sub>14.3%</sub>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=python&theme=dark" height="25" align="center" /> <sub>8.7%</sub></td>
+    <td><img src="https://skillicons.dev/icons?i=html&theme=dark" height="25" align="center" /> <sub>50.7%</sub>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=css&theme=dark" height="25" align="center" /> <sub>22.5%</sub>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=js&theme=dark" height="25" align="center" /> <sub>19.1%</sub>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=python&theme=dark" height="25" align="center" /> <sub>7.8%</sub></td>
   </tr>
   <tr>
     <td><b><a href="https://github.com/yashwanthR1207/IEEE-project-espnow">Ieee Project Espnow</a></b></td>
@@ -204,10 +208,6 @@ My mission is simple — bridge the gap between hardware and software through di
   <tr>
     <td><b><a href="https://github.com/yashwanthR1207/ESP-32-Ultrasonic-test-code">Esp 32 Ultrasonic Test Code</a></b></td>
     <td><img src="https://skillicons.dev/icons?i=cpp&theme=dark" height="25" align="center" /> <sub>100.0%</sub></td>
-  </tr>
-  <tr>
-    <td><b><a href="https://github.com/yashwanthR1207/Inventory-QR">Inventory Qr</a></b></td>
-    <td><img src="https://skillicons.dev/icons?i=ts&theme=dark" height="25" align="center" /> <sub>71.0%</sub>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=css&theme=dark" height="25" align="center" /> <sub>23.8%</sub>&nbsp;&nbsp;<b>PLpgSQL:</b> <sub>4.5%</sub></td>
   </tr>
   <tr>
     <td><b><a href="https://github.com/yashwanthR1207/yashwanthportfolio">Yashwanthportfolio</a></b></td>
