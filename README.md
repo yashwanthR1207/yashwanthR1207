@@ -146,6 +146,10 @@ My mission is simple — bridge the gap between hardware and software through di
     <th>Tech Stack</th>
   </tr>
   <tr>
+    <td><b><a href="https://github.com/yashwanthR1207/DBMS">Dbms</a></b></td>
+    <td><img src="https://skillicons.dev/icons?i=cpp&theme=dark" height="25" align="center" /> <sub>100.0%</sub></td>
+  </tr>
+  <tr>
     <td><b><a href="https://github.com/yashwanthR1207/Inventory-QR">Inventory Qr</a></b></td>
     <td><img src="https://skillicons.dev/icons?i=js&theme=dark" height="25" align="center" /> <sub>78.5%</sub>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=css&theme=dark" height="25" align="center" /> <sub>14.5%</sub>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=python&theme=dark" height="25" align="center" /> <sub>3.4%</sub>&nbsp;&nbsp;<b>PLpgSQL:</b> <sub>3.2%</sub></td>
   </tr>
