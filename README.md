@@ -17,23 +17,29 @@
 
 <img src="assets/headers/01_tech_stack.svg" width="100%" alt="TECH_STACK" />
 
-<br />
+<br /><br />
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=js,ts,html,css,cpp,c,py,postgres,bash&theme=dark" alt="Languages" />
-<br />
-<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,ros,matlab,react,nextjs,nodejs,express,tailwind,supabase,vercel&theme=dark" alt="Hardware & Web" />
-<br />
+
+<br /><br />
+
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,ros,matlab&theme=dark" alt="Hardware & Sim" />
+&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,supabase,vercel&theme=dark" alt="Web & Cloud" />
+
+<br /><br />
+
 <img src="https://skillicons.dev/icons?i=git,github,githubactions,linux,ubuntu,docker,postman,vscode,figma&theme=dark" alt="Tools" />
 
-<br />
+<br /><br />
 
-<sub><code>ESP32</code> &middot; <code>ESP8266</code> &middot; <code>NodeMCU</code> &middot; <code>ESP-NOW</code> &middot; <code>MQTT</code> &middot; <code>I2C / SPI / UART</code> &middot; <code>KiCad</code> &middot; <code>Simulink</code> &middot; <code>Flysky RF</code></sub>
+<sub><code>ESP32</code> &nbsp;&middot;&nbsp; <code>ESP8266</code> &nbsp;&middot;&nbsp; <code>NodeMCU</code> &nbsp;&middot;&nbsp; <code>ESP-NOW</code> &nbsp;&middot;&nbsp; <code>MQTT</code> &nbsp;&middot;&nbsp; <code>I2C / SPI / UART</code> &nbsp;&middot;&nbsp; <code>KiCad</code> &nbsp;&middot;&nbsp; <code>Simulink</code> &nbsp;&middot;&nbsp; <code>Flysky RF</code></sub>
 
 </div>
 
-<br />
+<br /><br />
 
 <img src="assets/headers/02_projects.svg" width="100%" alt="REPOSITORIES" />
 
