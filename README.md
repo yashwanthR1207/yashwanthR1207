@@ -67,36 +67,99 @@
 
 <div align="center">
 
-#### `LANGUAGES`
-
-<img src="https://skillicons.dev/icons?i=js,ts,html,css,cpp,c,py,postgres&theme=dark" alt="GitHub Languages Tech Stack Stickers" />
+<!-- 4x Ultra-Crisp 1920px Pixel-Blueprint Animated Tech Stack Dashboards -->
+<img src="assets/stack_01_embedded_iot.gif" width="100%" alt="Embedded Systems, MCUs & IoT Architecture — 1920px Pixel Blueprint" />
 
 <br /><br />
 
-<img src="https://img.shields.io/badge/JavaScript-38.3%25-2a2a2a?style=flat-square&labelColor=141414&logo=javascript&logoColor=eaeaea" height="22" />
-<img src="https://img.shields.io/badge/HTML-16.6%25-2a2a2a?style=flat-square&labelColor=141414&logo=html5&logoColor=eaeaea" height="22" />
-<img src="https://img.shields.io/badge/C%2B%2B-14.1%25-2a2a2a?style=flat-square&labelColor=141414&logo=cplusplus&logoColor=eaeaea" height="22" />
-<img src="https://img.shields.io/badge/TypeScript-13.9%25-2a2a2a?style=flat-square&labelColor=141414&logo=typescript&logoColor=eaeaea" height="22" />
-<img src="https://img.shields.io/badge/CSS-11.7%25-2a2a2a?style=flat-square&labelColor=141414&logo=css3&logoColor=eaeaea" height="22" />
-<img src="https://img.shields.io/badge/Python-2.8%25-2a2a2a?style=flat-square&labelColor=141414&logo=python&logoColor=eaeaea" height="22" />
-<img src="https://img.shields.io/badge/PLpgSQL-0.5%25-2a2a2a?style=flat-square&labelColor=141414&logo=postgresql&logoColor=eaeaea" height="22" />
+<img src="assets/stack_02_languages_web.gif" width="100%" alt="Languages, Full-Stack & Database Matrix — 1920px Pixel Blueprint" />
+
+<br /><br />
+
+<img src="assets/stack_03_robotics_sim.gif" width="100%" alt="Robotics, Control Systems, Power & Simulation — 1920px Pixel Blueprint" />
+
+<br /><br />
+
+<img src="assets/stack_04_devtools_workflow.gif" width="100%" alt="DevOps, EDA & Hardware-to-Cloud Pipeline — 1920px Pixel Blueprint" />
+
+<br /><br />
+
+#### `01 // PROGRAMMING LANGUAGES (GITHUB API BYTE SHARE)`
+
+<img src="https://skillicons.dev/icons?i=js,ts,html,css,cpp,c,py,postgres,bash&theme=dark" alt="Programming Languages Stickers" />
+
+<br /><br />
+
+<img src="https://img.shields.io/badge/JavaScript-39.0%25-2a2a2a?style=flat-square&labelColor=141414&logo=javascript&logoColor=fbbf24" height="22" />
+<img src="https://img.shields.io/badge/HTML5-16.9%25-2a2a2a?style=flat-square&labelColor=141414&logo=html5&logoColor=ff5c5c" height="22" />
+<img src="https://img.shields.io/badge/C%2B%2B-14.4%25-2a2a2a?style=flat-square&labelColor=141414&logo=cplusplus&logoColor=6ec6ff" height="22" />
+<img src="https://img.shields.io/badge/TypeScript-14.1%25-2a2a2a?style=flat-square&labelColor=141414&logo=typescript&logoColor=6ec6ff" height="22" />
+<img src="https://img.shields.io/badge/CSS3-12.0%25-2a2a2a?style=flat-square&labelColor=141414&logo=css3&logoColor=eaeaea" height="22" />
+<img src="https://img.shields.io/badge/Python-2.9%25-2a2a2a?style=flat-square&labelColor=141414&logo=python&logoColor=4ade80" height="22" />
+<img src="https://img.shields.io/badge/PLpgSQL-0.5%25-2a2a2a?style=flat-square&labelColor=141414&logo=postgresql&logoColor=6ec6ff" height="22" />
 <img src="https://img.shields.io/badge/C-0.3%25-2a2a2a?style=flat-square&labelColor=141414&logo=c&logoColor=eaeaea" height="22" />
+<img src="https://img.shields.io/badge/Embedded_C-2a2a2a?style=flat-square&logo=c&logoColor=eaeaea" height="22" />
 
 <br /><br />
 
-#### `HARDWARE, EMBEDDED & TOOLS (FROM REPOS)`
+#### `02 // EMBEDDED, MICROCONTROLLERS & IOT PROTOCOLS`
 
-<img src="https://skillicons.dev/icons?i=arduino,git,github,linux,vscode&theme=dark" alt="Hardware & Dev Tools Stickers" />
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi&theme=dark" alt="Microcontrollers Stickers" />
 
 <br /><br />
 
-<img src="https://img.shields.io/badge/ESP32-2a2a2a?style=flat-square&logo=espressif&logoColor=eaeaea" height="22" />
-<img src="https://img.shields.io/badge/ESP8266-2a2a2a?style=flat-square&logo=espressif&logoColor=eaeaea" height="22" />
+<img src="https://img.shields.io/badge/ESP32-2a2a2a?style=flat-square&logo=espressif&logoColor=6ec6ff" height="22" />
+<img src="https://img.shields.io/badge/ESP8266-2a2a2a?style=flat-square&logo=espressif&logoColor=6ec6ff" height="22" />
 <img src="https://img.shields.io/badge/NodeMCU-2a2a2a?style=flat-square&logo=espressif&logoColor=eaeaea" height="22" />
-<img src="https://img.shields.io/badge/ESP--NOW-2a2a2a?style=flat-square&logo=wifi&logoColor=eaeaea" height="22" />
-<img src="https://img.shields.io/badge/Arduino_Uno-2a2a2a?style=flat-square&logo=arduino&logoColor=eaeaea" height="22" />
+<img src="https://img.shields.io/badge/Arduino_Uno-2a2a2a?style=flat-square&logo=arduino&logoColor=4ade80" height="22" />
+<img src="https://img.shields.io/badge/Raspberry_Pi-2a2a2a?style=flat-square&logo=raspberrypi&logoColor=eaeaea" height="22" />
+<img src="https://img.shields.io/badge/ESP--NOW-2a2a2a?style=flat-square&logo=wifi&logoColor=6ec6ff" height="22" />
+<img src="https://img.shields.io/badge/Wi--Fi_%2F_BLE-2a2a2a?style=flat-square&logo=bluetooth&logoColor=6ec6ff" height="22" />
+<img src="https://img.shields.io/badge/MQTT-2a2a2a?style=flat-square&logo=eclipsemosquitto&logoColor=4ade80" height="22" />
+<img src="https://img.shields.io/badge/I2C_%2F_SPI_%2F_UART-2a2a2a?style=flat-square" height="22" />
+<img src="https://img.shields.io/badge/DHT11_%2F_HC--SR04_%2F_OLED-2a2a2a?style=flat-square" height="22" />
+<img src="https://img.shields.io/badge/Gas_%2F_Fire_%2F_Water_Level-2a2a2a?style=flat-square" height="22" />
+<img src="https://img.shields.io/badge/Relays_%26_PWM_Loads-2a2a2a?style=flat-square" height="22" />
+
+<br /><br />
+
+#### `03 // ROBOTICS, CONTROL, POWER & SIMULATION`
+
+<img src="https://skillicons.dev/icons?i=ros,matlab&theme=dark" alt="Robotics & Simulation Stickers" />
+
+<br /><br />
+
+<img src="https://img.shields.io/badge/ROS-2a2a2a?style=flat-square&logo=ros&logoColor=eaeaea" height="22" />
+<img src="https://img.shields.io/badge/MATLAB-2a2a2a?style=flat-square&logo=mathworks&logoColor=fbbf24" height="22" />
+<img src="https://img.shields.io/badge/Simulink-2a2a2a?style=flat-square&logo=mathworks&logoColor=6ec6ff" height="22" />
+<img src="https://img.shields.io/badge/KiCad_%2F_PCB_Design-2a2a2a?style=flat-square&logo=kicad&logoColor=4ade80" height="22" />
 <img src="https://img.shields.io/badge/Flysky_FS--i6_RF-2a2a2a?style=flat-square" height="22" />
-<img src="https://img.shields.io/badge/DHT11_%2F_Ultrasonic_%2F_OLED-2a2a2a?style=flat-square" height="22" />
+<img src="https://img.shields.io/badge/H--Bridge_%2F_Motor_Drivers-2a2a2a?style=flat-square" height="22" />
+<img src="https://img.shields.io/badge/Power_Management-2a2a2a?style=flat-square" height="22" />
+<img src="https://img.shields.io/badge/Sensors_%26_Actuators-2a2a2a?style=flat-square" height="22" />
+
+<br /><br />
+
+#### `04 // FULL-STACK, BACKEND, DATABASES & CLOUD`
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,postgres,supabase,vercel&theme=dark" alt="Web Backend & Cloud Stickers" />
+
+<br /><br />
+
+<img src="https://img.shields.io/badge/React-2a2a2a?style=flat-square&logo=react&logoColor=6ec6ff" height="22" />
+<img src="https://img.shields.io/badge/Next.js-2a2a2a?style=flat-square&logo=nextdotjs&logoColor=eaeaea" height="22" />
+<img src="https://img.shields.io/badge/Node.js-2a2a2a?style=flat-square&logo=nodedotjs&logoColor=4ade80" height="22" />
+<img src="https://img.shields.io/badge/Express.js-2a2a2a?style=flat-square&logo=express&logoColor=eaeaea" height="22" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-2a2a2a?style=flat-square&logo=tailwindcss&logoColor=6ec6ff" height="22" />
+<img src="https://img.shields.io/badge/PostgreSQL-2a2a2a?style=flat-square&logo=postgresql&logoColor=6ec6ff" height="22" />
+<img src="https://img.shields.io/badge/Supabase-2a2a2a?style=flat-square&logo=supabase&logoColor=4ade80" height="22" />
+<img src="https://img.shields.io/badge/Vercel-2a2a2a?style=flat-square&logo=vercel&logoColor=eaeaea" height="22" />
+
+<br /><br />
+
+#### `05 // DEVOPS, DESIGN & ENGINEERING TOOLS`
+
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,linux,ubuntu,docker,postman,vscode,figma&theme=dark" alt="DevTools & Design Stickers" />
 
 </div>
 
