@@ -1,18 +1,19 @@
-<svg width="960" height="82" viewBox="0 0 960 82" xmlns="http://www.w3.org/2000/svg">
+<svg width="960" height="62" viewBox="0 0 960 62" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <pattern id="minor" width="20" height="20" patternUnits="userSpaceOnUse">
-      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(255,255,255,0.045)" stroke-width="1"/>
+    <pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
     </pattern>
   </defs>
-  <rect width="960" height="82" rx="4" fill="#2a2a2a"/>
-  <rect width="960" height="82" rx="4" fill="url(#minor)"/>
-  <line x1="0" y1="1" x2="960" y2="1" stroke="rgba(255,255,255,0.22)" stroke-width="1"/>
-  <path d="M12 66 V74 H24 M948 66 V74 H936" fill="none" stroke="#a0a0a0" stroke-width="1.5"/>
-  <text x="480" y="34" fill="#eaeaea" font-family="'Courier New', monospace" font-size="13" text-anchor="middle" letter-spacing="1.8">&#169; 2026 YASHWANTH R.  //  DESIGNED AS A BLUEPRINT</text>
-  <text x="480" y="56" fill="#a0a0a0" font-family="'Courier New', monospace" font-size="11" text-anchor="middle" letter-spacing="1.5">12.30&#176;N &#183; 76.64&#176;E  |  VVCE MYSURU  |  ELECTRICAL &amp; ELECTRONICS &#183; IOT &#183; ROBOTICS</text>
-  <circle cx="24" cy="24" r="3" fill="#4ade80">
-    <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
-  </circle>
-  <text x="34" y="28" fill="#888888" font-family="'Courier New', monospace" font-size="10" letter-spacing="1">REV 2026.1</text>
-  <text x="936" y="28" fill="#888888" font-family="'Courier New', monospace" font-size="10" text-anchor="end" letter-spacing="1">EOF //</text>
+  <rect width="960" height="62" fill="#2a2a2a"/>
+  <rect width="960" height="62" fill="url(#g)"/>
+  <rect x="2" y="2" width="956" height="58" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="2"/>
+  <rect x="2" y="2" width="8" height="8" fill="#eaeaea"/>
+  <rect x="950" y="2" width="8" height="8" fill="#eaeaea"/>
+  <rect x="2" y="52" width="8" height="8" fill="#eaeaea"/>
+  <rect x="950" y="52" width="8" height="8" fill="#eaeaea"/>
+  <rect x="24" y="26" width="8" height="8" fill="#4ade80">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+  </rect>
+  <text x="480" y="36" fill="#eaeaea" font-family="'Courier New', monospace" font-size="12" text-anchor="middle" letter-spacing="2">GITHUB.COM/YASHWANTHR1207  //  EOF</text>
+  <text x="936" y="35" fill="#888888" font-family="'Courier New', monospace" font-size="10" text-anchor="end" letter-spacing="1.2">PIXEL.BP</text>
 </svg>

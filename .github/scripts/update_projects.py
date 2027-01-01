@@ -1,3 +1,4 @@
+"""Auto-sync ALL public GitHub repositories of yashwanthR1207 into README.md with real tech stack stickers."""
 import urllib.request
 import urllib.parse
 import json
@@ -5,107 +6,157 @@ import re
 import os
 
 USERNAME = "yashwanthR1207"
-EXCLUDE_FORKS = True
-
-# Featured 3D-rendered showcase repos (displayed separately in the Project Schematics grid)
-FEATURED_REPOS = {
-    "yashwanthr1207",
-    "inventory-qr",
-    "inventory-management-system",
-    "aiot-plant-detection-",
-    "iotautomations",
-    "robo-sumo-version-1",
-    "robosoccer-version1",
-    "iot-based-intelligent-godown-automation-and-safety-system",
-    "smart-home-automation-system-using-esp8266",
-    "hazard-node-to-base-node-sensordata",
-}
+EXCLUDE_NAMES = {"yashwanthr1207", "179readme"}
+EXCLUDE_FORKS = False  # Include all repos; forks labeled explicitly
 
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN")
+
+SKILL_ICON_MAP = {
+    "c++": "cpp",
+    "c": "c",
+    "python": "python",
+    "javascript": "js",
+    "typescript": "ts",
+    "html": "html",
+    "css": "css",
+    "arduino": "arduino",
+    "raspberry pi": "raspberrypi",
+    "plpgsql": "postgres",
+    "sql": "postgres",
+    "shell": "bash",
+    "java": "java",
+    "c#": "cs",
+    "php": "php",
+    "vue": "vue",
+    "react": "react",
+    "nodejs": "nodejs",
+    "docker": "docker",
+    "linux": "linux",
+    "ros": "ros",
+    "matlab": "matlab",
+}
 
 def make_request(url):
     req = urllib.request.Request(url)
     req.add_header("Accept", "application/vnd.github.v3+json")
+    req.add_header("User-Agent", "yashwanthR1207-readme-sync")
     if GITHUB_TOKEN:
         req.add_header("Authorization", f"token {GITHUB_TOKEN}")
     try:
-        with urllib.request.urlopen(req) as response:
+        with urllib.request.urlopen(req, timeout=20) as response:
             return json.loads(response.read().decode())
     except Exception as e:
         print(f"Error fetching {url}: {e}")
         return None
 
 def get_repos():
-    url = f"https://api.github.com/users/{USERNAME}/repos?type=public&sort=updated&per_page=100"
+    url = f"https://api.github.com/users/{USERNAME}/repos?type=public&sort=pushed&per_page=100"
     repos = make_request(url)
     if not repos:
         return []
-    if EXCLUDE_FORKS:
-        repos = [repo for repo in repos if not repo.get("fork")]
-    return [repo for repo in repos if repo["name"].lower() not in FEATURED_REPOS]
+    out = []
+    for r in repos:
+        if r["name"].lower() in EXCLUDE_NAMES:
+            continue
+        if EXCLUDE_FORKS and r.get("fork"):
+            continue
+        langs = make_request(r["languages_url"]) or {}
+        r["languages"] = langs
+        out.append(r)
+    return out
 
-def blueprint_badge(label, value="", color="2a2a2a", label_color="181818"):
-    l = urllib.parse.quote(label.upper())
-    if value:
-        v = urllib.parse.quote(value.upper())
-        return f'<img src="https://img.shields.io/badge/{l}-{v}-{color}?style=flat-square&labelColor={label_color}" height="20" align="middle" />'
-    return f'<img src="https://img.shields.io/badge/{l}-{color}?style=flat-square" height="20" align="middle" />'
+def classify_repo(repo):
+    n = (repo["name"] + " " + (repo.get("description") or "")).lower()
+    if any(k in n for k in ["robo", "rc-car", "rc car", "sumo", "soccer", "flysky"]):
+        return "ROBOTICS & CONTROL"
+    if any(k in n for k in ["esp", "iot", "aiot", "sensor", "godown", "smart-home", "smart home", "led-blink", "arduino", "water-level", "hazard", "relay", "nodemcu", "node-mcu", "gridmesh", "bluetooth", "bluthooth"]):
+        return "IOT, EMBEDDED & HARDWARE"
+    return "WEB, FULL-STACK & SOFTWARE"
 
-def format_stack(repo):
+def pretty_name(raw):
+    cleaned = raw.replace("-", " ").replace("_", " ").strip()
+    cleaned = re.sub(r"\s+", " ", cleaned)
+    return cleaned if any(c.isupper() for c in cleaned) else cleaned.title()
+
+def build_stack_html(repo):
+    langs = repo.get("languages") or {}
+    total = sum(langs.values())
     parts = []
-    lang = repo.get("language")
-    if lang:
-        parts.append(blueprint_badge("LANG", lang, color="3a3a3a", label_color="181818"))
-    for topic in repo.get("topics", [])[:2]:
-        parts.append(blueprint_badge(topic.replace("-", " "), color="2a2a2a"))
+    if total > 0:
+        for lang, b in sorted(langs.items(), key=lambda x: -x[1]):
+            pct = (b / total) * 100.0
+            if pct < 1.0:
+                continue
+            icon = SKILL_ICON_MAP.get(lang.lower())
+            if icon:
+                parts.append(
+                    f'<img src="https://skillicons.dev/icons?i={icon}&theme=dark" height="22" alt="{lang}" title="{lang} ({pct:.1f}%)" align="middle" /> '
+                    f'<sub>{pct:.0f}%</sub>'
+                )
+            else:
+                lbl = urllib.parse.quote(lang.upper())
+                parts.append(
+                    f'<img src="https://img.shields.io/badge/{lbl}-{pct:.0f}%25-2a2a2a?style=flat-square&labelColor=181818" height="20" align="middle" />'
+                )
+    if not parts:
+        # Infer clean sticker for empty/doc hardware repos based on repo name
+        n = repo["name"].lower()
+        if "esp32" in n or "esp-32" in n or "esp-now" in n or "espnow" in n or "esp" in n:
+            parts.append('<img src="https://skillicons.dev/icons?i=arduino&theme=dark" height="22" alt="ESP / Arduino" align="middle" /> <sub>ESP</sub>')
+        elif "arduino" in n:
+            parts.append('<img src="https://skillicons.dev/icons?i=arduino&theme=dark" height="22" alt="Arduino" align="middle" /> <sub>INO</sub>')
+        else:
+            parts.append('<code>REPO</code>')
+
+    if repo.get("fork"):
+        parts.append('<img src="https://img.shields.io/badge/FORK-181818?style=flat-square" height="18" align="middle" />')
     stars = repo.get("stargazers_count", 0)
     if stars > 0:
-        parts.append(blueprint_badge("STARS", str(stars), color="4ade80", label_color="181818"))
-    if not parts:
-        parts.append("<code>HARDWARE / DOCS</code>")
-    return " ".join(parts)
+        parts.append(f'<img src="https://img.shields.io/badge/%E2%98%85-{stars}-2a2a2a?style=flat-square&labelColor=181818" height="18" align="middle" />')
+    return "&nbsp; ".join(parts)
 
 def generate_markdown(repos):
-    # Prioritize repos with live demos, descriptions, or stars; keep table compact (top 14)
-    repos_sorted = sorted(
-        repos,
-        key=lambda r: (
-            1 if r.get("homepage") else 0,
-            r.get("stargazers_count", 0),
-            1 if r.get("description") else 0,
-            r.get("pushed_at", ""),
-        ),
-        reverse=True,
-    )
-    shown = [r for r in repos_sorted if r["name"].lower() not in {"179readme"}][:14]
+    order = ["IOT, EMBEDDED & HARDWARE", "ROBOTICS & CONTROL", "WEB, FULL-STACK & SOFTWARE"]
+    groups = {k: [] for k in order}
+    for r in repos:
+        groups[classify_repo(r)].append(r)
 
-    lines = [
-        "<table>",
-        "  <tr>",
-        '    <th align="left">Repository</th>',
-        '    <th align="left">Notes</th>',
-        '    <th align="left">Stack &amp; Links</th>',
-        "  </tr>",
-    ]
-    for repo in shown:
-        raw_name = repo["name"].replace("-", " ").replace("_", " ").strip()
-        name = raw_name if any(c.isupper() for c in raw_name) else raw_name.title()
-        url = repo["html_url"]
-        desc = (repo.get("description") or "Engineering & embedded systems repository.").replace("\n", " ").strip()
-        if len(desc) > 95:
-            desc = desc[:92].rstrip() + "..."
-        stack_html = format_stack(repo)
-        homepage = (repo.get("homepage") or "").strip()
-        if homepage:
-            stack_html += f' <a href="{homepage}">{blueprint_badge("LIVE", "DEMO", color="2a2a2a", label_color="181818")}</a>'
-
-        lines.append("  <tr>")
-        lines.append(f'    <td><b><a href="{url}">{name}</a></b></td>')
-        lines.append(f"    <td><sub>{desc}</sub></td>")
-        lines.append(f"    <td>{stack_html}</td>")
-        lines.append("  </tr>")
-    lines.append("</table>")
-    return "\n".join(lines)
+    chunks = []
+    for grp in order:
+        items = groups[grp]
+        if not items:
+            continue
+        # Sort by stars desc, live homepage desc, then latest push
+        items.sort(key=lambda r: (r.get("stargazers_count", 0), 1 if r.get("homepage") else 0, r.get("pushed_at") or ""), reverse=True)
+        chunks.append(f"#### `[{len(items):02d}]` {grp}\n")
+        chunks.append("<table>")
+        chunks.append('  <tr>')
+        chunks.append('    <th align="left">Repository</th>')
+        chunks.append('    <th align="left">Tech Stack</th>')
+        chunks.append('    <th align="center">Links</th>')
+        chunks.append('  </tr>')
+        for r in items:
+            name = pretty_name(r["name"])
+            url = r["html_url"]
+            desc = (r.get("description") or "").replace("\n", " ").strip()
+            if desc:
+                if len(desc) > 90:
+                    desc = desc[:87].rstrip() + "..."
+                name_cell = f'<b><a href="{url}">{name}</a></b><br /><sub>{desc}</sub>'
+            else:
+                name_cell = f'<b><a href="{url}">{name}</a></b>'
+            stack_cell = build_stack_html(r)
+            hp = (r.get("homepage") or "").strip()
+            link_parts = [f'<a href="{url}"><img src="https://img.shields.io/badge/REPO-181818?style=flat-square" height="20" alt="Repo" /></a>']
+            if hp:
+                link_parts.append(f'<a href="{hp}"><img src="https://img.shields.io/badge/LIVE-2a2a2a?style=flat-square&color=4ade80&labelColor=181818" height="20" alt="Live" /></a>')
+            chunks.append("  <tr>")
+            chunks.append(f"    <td>{name_cell}</td>")
+            chunks.append(f"    <td>{stack_cell}</td>")
+            chunks.append(f'    <td align="center">{" ".join(link_parts)}</td>')
+            chunks.append("  </tr>")
+        chunks.append("</table>\n")
+    return "\n".join(chunks).strip()
 
 def update_readme(markdown):
     with open("README.md", "r", encoding="utf-8") as f:
@@ -121,8 +172,7 @@ def update_readme(markdown):
 if __name__ == "__main__":
     repos = get_repos()
     if repos:
-        markdown = generate_markdown(repos)
-        update_readme(markdown)
-        print(f"Updated README with {len(repos)} additional repos.")
+        update_readme(generate_markdown(repos))
+        print(f"Updated README with all {len(repos)} public GitHub repos.")
     else:
-        print("No repos returned; leaving README untouched.")
+        print("No repos fetched; leaving README untouched.")
