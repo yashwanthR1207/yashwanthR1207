@@ -89,7 +89,7 @@
 | [Inventory Management System](https://github.com/yashwanthR1207/Inventory-Management-System) | <img src="https://skillicons.dev/icons?i=ts,css,js,cpp&theme=dark" height="20" align="middle" alt="ts,css,js,cpp" /> | [↗](https://inventory-management-system-one-nu.vercel.app) |
 | [Cv Flower](https://github.com/yashwanthR1207/cv-flower) | <img src="https://skillicons.dev/icons?i=js,css,html&theme=dark" height="20" align="middle" alt="js,css,html" /> | [↗](https://its-flowers-cv.vercel.app) |
 | [Main Portfolio](https://github.com/yashwanthR1207/main-portfolio) | <img src="https://skillicons.dev/icons?i=css,html,js&theme=dark" height="20" align="middle" alt="css,html,js" /> | [↗](https://main-portfolio-eta-orcin.vercel.app) |
-| [Edgeiq](https://github.com/yashwanthR1207/edgeiq) | <img src="https://skillicons.dev/icons?i=html,js,python&theme=dark" height="20" align="middle" alt="html,js,python" /> | — |
+| [Edgeiq](https://github.com/yashwanthR1207/edgeiq) | <img src="https://skillicons.dev/icons?i=html,python,js,css&theme=dark" height="20" align="middle" alt="html,python,js,css" /> | — |
 | [DBMS](https://github.com/yashwanthR1207/DBMS) | <img src="https://skillicons.dev/icons?i=cpp&theme=dark" height="20" align="middle" alt="cpp" /> | — |
 | [MRIT backend](https://github.com/yashwanthR1207/MRIT-backend) | <img src="https://skillicons.dev/icons?i=js,cpp&theme=dark" height="20" align="middle" alt="js,cpp" /> | — |
 | [Ethos Workshop Rudransh](https://github.com/yashwanthR1207/ethos-workshop-rudransh) `fork` | <img src="https://skillicons.dev/icons?i=css,html,js,ts&theme=dark" height="20" align="middle" alt="css,html,js,ts" /> | — |
